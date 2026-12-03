@@ -1,37 +1,40 @@
 <img width="256" height="256" alt="SYF Core" src="https://github.com/user-attachments/assets/5fcf53a4-981c-421f-b28b-3e9f7bca85f1" />
 
-![Status: CANONICAL / SEALED](https://img.shields.io/badge/STATUS-CANONICAL%20%2F%20SEALED-0b1c2d?style=for-the-badge)
+![Status: SPECIFICATION / PUBLIC REFERENCE](https://img.shields.io/badge/STATUS-SPECIFICATION%20%2F%20REFERENCE-0b1c2d?style=for-the-badge)
 
-# SYF - Systemic Fire Law
+# SYF-Core — Systemic Fire Design Invariants
 
-**Status**: Canonical · v0.1-docs
-**License**: MIT
-**Philosophy**: Machine World Only
+- **Status**: Public Reference Specification · v0.1-docs
+- **License**: CC-BY-ND-4.0 (specification docs) · MIT (reference tooling) — see [LICENSING.md](./LICENSING.md)
+- **Scope**: Deterministic systems & machine-verifiable invariants
 
 ---
 
 ## Public Engine Layer
 
-SYF-Core is part of the **public canonical engine layer** of the CoreXalt
-ecosystem:
+SYF-Core is the foundational specification layer of the **CoreXalt** public
+engine lineage:
 
 ```text
 SYF-Core -> SYF-Gate -> SYF-Shield -> Anathema-Breaker -> SLIME-Core
 ```
 
-This layer remains open so the law, lineage, and audit surface are inspectable.
-Applied systems built from these engines, including SAFA, SLIME-Enterprise, and
-SLIME-APP, are controlled product editions. Enterprise or government deployments
-are expected to be sealed, signed, SBOM-backed, and distributed separately from
-the public engine layer.
+This layer remains public so the design invariants, lineage, and audit surface
+are inspectable. Downstream applied systems built from these primitives —
+including **WMW/WAX** (deterministic cryptographic memory), **SLIME**
+(execution-point actuation membrane), and enterprise editions — are engineered,
+tested, and distributed in their respective repositories.
+
+Live cryptographic verification surface: [corexalt.com/wmw](https://www.corexalt.com/wmw)
 
 ---
 
-### What is SYF?
+## What Is SYF-Core?
 
-SYF-Core is the **upstream thermodynamic theory** of the SYF ecosystem.
+SYF-Core defines the **foundational design invariants and continuity model** of
+the SYF / CoreXalt ecosystem.
 
-Its canonical expression is:
+Its core conceptual formulation is:
 
 ```text
 R = (F × E) / K
@@ -39,101 +42,115 @@ R = (F × E) / K
 
 Where:
 
-- **R** = Result
+- **R** = Systemic Ratio (bounded, measured output; not an unconstrained optimization target)
 - **F** = Focus
 - **E** = Effort
-- **K** = Complexity / chaos
+- **K** = Complexity / friction
 
-SYF-Core defines the foundational law layer from which the rest of the ecosystem derives.
+SYF-Core defines the upstream design specification from which downstream
+deterministic engines derive.
 
-It is **not** an application runtime.
-It is **not** an execution membrane.
-It is **not** a product surface.
-It is **not** an actuation layer.
+SYF-Core is **not** an application runtime, an execution membrane, a product
+surface, or an actuation layer.
 
-### Thermodynamic status
+### Design Foundation (Thermodynamics-Inspired)
 
-SYF-Core is not merely "inspired by" thermodynamics as a loose metaphor.
+SYF-Core is **inspired by thermodynamic intuition** — specifically continuity
+floors, bounded budgets, dissipation, and irreversibility — and translates
+those analogies into **deterministic software design invariants**.
 
-Its canonical basis is **thermodynamic in principle**. The formula `R = (F × E) / K`
-must be understood as part of a thermodynamic theoretical foundation, not as an
-optional interpretive layer added afterwards.
+It is **not** a claim of a new physical law or a formal derivation in
+statistical thermodynamics. The expression `R = (F × E) / K` is a dimensionless
+design formulation that guides concrete, testable mechanisms in downstream
+codebases (for example, bounded continuity floors in **SLIME** and
+deterministic memory amplitude scoring `A = max(1e-6, (F * E) / (F + D + eps))`
+in **WMW/WAX**).
 
-### Position in the ecosystem
+### Position in the Ecosystem
 
-Canonical lineage:
+Architectural lineage:
 
-- **SYF-Core** — upstream thermodynamic theory (this repo)
+- **SYF-Core** — foundational design invariants and continuity specification (this repo)
 - **SYF-Gate** — structural admissibility primitive
 - **SYF-Shield** — capacity, progression, and irreversibility primitive
-- **Anathema-Breaker** — sealed synthesis of Gate and Shield into a resolution core
-- **SLIME-Core** — canonical execution membrane built from that core
+- **Anathema-Breaker** — synthesis of Gate and Shield into a deterministic resolution core
+- **SLIME-Core** — execution-point membrane built from that core
 
 In short:
 
-- **SYF-Core** defines the upstream law.
+- **SYF-Core** defines the upstream design invariants.
 - **SYF-Gate** and **SYF-Shield** are intermediate primitives.
-- **Anathema-Breaker** is the sealed heart built from their synthesis.
-- **SLIME-Core** is the canonical execution membrane derived from that heart.
+- **Anathema-Breaker** synthesizes Gate and Shield into a deterministic core.
+- **SLIME-Core** enforces those boundaries at the actuation point.
 
-## Core Postulate
+---
 
-> **SYF defines mathematical invariants that make certain actions structurally impossible.**
+## Core Design Postulate
+
+> **SYF-Core defines deterministic design invariants intended to enforce structural boundaries at the execution layer, making out-of-policy actions impossible by construction.**
 
 ## Core Components
 
-- **SyFF** - Systemic Fire Formula: `R = (F x E) / K`
-- **R** - Systemic Ratio (invariant output, measured, never optimized)
-- **FirePlank** - Safety floor (continuity constraint)
-- **Core Axioms** - No governance, no oracle, no feedback, no intent
+- **SyFF** — Systemic Fire Formula: `R = (F × E) / K` (conceptual design formulation)
+- **R** — Systemic Ratio (measured structural indicator, not an unconstrained reward target)
+- **FirePlank** — Continuity floor (strict positive lower bound preventing silent zeroing)
+- **Core Axioms** — Deterministic evaluation without hidden governance, implicit oracles, or inferred intent
 
-## What SYF Is NOT
+## What SYF-Core Is NOT
 
-- A governance system
-- An alignment mechanism
+- A physical or formal thermodynamic law
+- A governance system or moral alignment framework
 - A token or economic model
-- A dashboard, pipeline, or service
-- Any system that requires human interpretation
-- A feedback, learning, or optimization loop
+- A dashboard, pipeline, or runtime service
+- A probabilistic feedback or self-optimizing loop
 
 ## Open Source Rationale
 
-SYF is open because **laws must be verifiable**.  
-This repository contains only what is necessary to **reproduce and audit the law**.
+SYF-Core is public because **design invariants must be inspectable and
+challengeable**. This repository preserves the specification lineage and
+sealed Genesis documentation so reviewers can trace where downstream
+engineering decisions came from.
 
 > "If it has intent, it's not kernel."
 
-## Structure
+---
 
-This repository is a **canonical documentation repository**.
-Markdown files are the source of truth. PDFs are sealed derivative exports.
+## Repository Structure
 
-## Genesis refers to:
+This repository is a **public specification and archive repository**. Markdown
+files are the readable reference; PDFs under `docs/releases/genesis/` are
+sealed historical exports verified by SHA-256 checksums.
 
-- the initial canonical phase of SYF
-- not a single file
-- not a runtime
-- not an implementation
+> **Note on the Genesis Archive**: The documents under `docs/genesis/` and the
+> sealed PDFs preserve the original early-stage Genesis texts verbatim (some of
+> which use earlier "law" / thermodynamic phrasing). Their checksums remain
+> intact for provenance; this README states the current engineering and
+> scientific scope.
 
-Within this public repository, the authoritative canonical index is
-`docs/genesis/BUNDLE.md`.
-The sealed Genesis canon is defined by the documents listed there.
+### Genesis Index
 
-```
+Within this repository, the sealed historical Genesis bundle is indexed in
+`docs/genesis/BUNDLE.md` and consists of:
+
+- `FOUNDATION.md`
+- `WHY_MORAL_LAWS_FAIL.md`
+- `LEXICON.md`
+
+```text
 docs/
-├── genesis/ # PRIMARY CANON (Genesis Layer)
-│   ├── FOUNDATION.md # SYF foundational law
+├── genesis/ # Historical Genesis archive (sealed verbatim)
+│   ├── FOUNDATION.md
 │   ├── WHY_MORAL_LAWS_FAIL.md
-│   ├── LEXICON.md # Canonical vocabulary
+│   ├── LEXICON.md
 │   └── BUNDLE.md # Sealing & integrity manifest
 │
-├── SyFF.md # The formula (support canon)
-├── R.md # The invariant output
-├── FIREPLANK.md # The safety floor
-├── CORE_AXIOMS.md # Non-negotiable constraints
-├── SYF_CORE.md # Full technical specification
-├── appendix/ # Supporting or experimental documents (not part of the canonical law)
-│   └── SYFBOT_CANON.md # Guardian specification (non-canon)
+├── SyFF.md # Conceptual formulation notes
+├── R.md # Ratio indicator notes
+├── FIREPLANK.md # Continuity floor specification
+├── CORE_AXIOMS.md # Non-negotiable design constraints
+├── SYF_CORE.md # Technical specification
+├── appendix/ # Supporting / experimental notes (non-normative)
+│   └── SYFBOT_CANON.md
 │
 └── releases/
     ├── genesis/
@@ -148,47 +165,31 @@ docs/
         └── SYF_Genesis_Public_Short_v1.0.sha256
 ```
 
-## For Researchers
+---
 
-This law is:
-- **Falsifiable** - test it, break it, prove it wrong
-- **Attackable** - find the edge cases
-- **Cold** - no hype, no narrative, no promises
+## For Researchers & Reviewers
 
-We seek logical and structural critique, not adoption metrics.
+This specification is meant to be:
+
+- **Falsifiable** — challenge assumptions, find failure modes, test boundaries
+- **Attackable** — probe edge cases in downstream implementations
+- **Direct** — no hype, no inflated claims, no unverified promises
+
+We welcome logical, mathematical, and systems-engineering critique.
+
+If an implementation or experiment contradicts a claimed invariant, the
+discrepancy is treated as a defect to be documented and resolved through
+reproducible tests and counterexamples.
 
 ---
 
-### Related Repositories
+## Related Repositories & Live Surfaces
 
-SYF-Core defines the law only.
+Executable instantiations and verification tooling live outside this
+specification repository:
 
-Experimental, illustrative, or executable instantiations exist outside this repository:
-
-- **SYF-Lab**  
-  https://github.com/AnathemaOfficial/SYF-Lab  
-  Observation protocols, signal transport (FRAME-R), and experimental instrumentation.
-
-- **SYF-Minimal**  
-  https://github.com/AnathemaOfficial/SYF-Minimal  
-  Minimal, deterministic reference implementations and test vectors for the SYF invariant.
-
-If an experiment contradicts the law, the experiment is invalid - not the law.
-
----
-
-## Canonical Documents
-
-Within this public repository, the normative Genesis bundle is indexed by
-`docs/genesis/BUNDLE.md` and consists of:
-
-- **FOUNDATION.md**
-- **WHY_MORAL_LAWS_FAIL.md**
-- **LEXICON.md**
-
-Supporting documents under `docs/` extend context, terminology, and public
-reference material, but the Genesis bundle is the sealed canonical core.
+- **Live Cryptographic Demo (WMW/WAX + SLIME)** — [corexalt.com/wmw](https://www.corexalt.com/wmw): interactive verification surface with cryptographic `AUTHORIZED` and `IMPOSSIBLE` receipts.
+- **SYF-Lab** — [AnathemaOfficial/SYF-Lab](https://github.com/AnathemaOfficial/SYF-Lab): observation protocols, signal transport (FRAME-R), and experimental instrumentation.
+- **SYF-Minimal** — [AnathemaOfficial/SYF-Minimal](https://github.com/AnathemaOfficial/SYF-Minimal): minimal, deterministic reference implementations and test vectors.
 
 All code in this repository is non-normative and provided for reference only.
-
----
